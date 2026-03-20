@@ -1,0 +1,11 @@
+# Dữ liệu cục bộ — không commit
+000/
+001/
+.downloaded_hashes.json
+
+# Môi trường Python
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
